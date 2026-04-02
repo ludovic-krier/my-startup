@@ -1,0 +1,27 @@
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* Le style d'une seule carte */
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  flex-basis: 250px;
+  flex-grow: 1;
+  margin: 10px;
+  /* Optionnel : ajout d'un fond blanc et d'une ombre pour la visibilité */
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 150px;
+}
+
+.card h3 {
+  flex-grow: 1;
+  padding-left: 20px;
+}
